@@ -1,0 +1,75 @@
+.problem {
+  padding: 8rem 4rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.problem__text h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+.problem__text p {
+  color: var(--grey);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.problem__text p strong {
+  color: var(--black);
+  font-weight: 500;
+}
+
+.problem__visual {
+  position: relative;
+  height: 400px;
+}
+
+.kanji-large {
+  font-family: var(--font-heading);
+  font-size: 20rem;
+  color: var(--tan);
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 1;
+  user-select: none;
+}
+
+.kanji-overlay {
+  position: absolute;
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  color: var(--red);
+  right: 4rem;
+  top: 50%;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+}
+
+@media (max-width: 1024px) {
+  .problem {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .problem__visual {
+    height: 250px;
+  }
+
+  .kanji-large {
+    font-size: 12rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .problem {
+    padding: 4rem 2rem;
+  }
+}

@@ -1,0 +1,57 @@
+.testimonial {
+  padding: 8rem 4rem;
+  background: linear-gradient(135deg, var(--tan) 0%, var(--white) 100%);
+  position: relative;
+}
+
+.testimonial__content {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+
+.quote-mark {
+  font-family: var(--font-heading);
+  font-size: 12rem;
+  color: var(--red);
+  opacity: 0.15;
+  position: absolute;
+  top: -4rem;
+  left: -2rem;
+  line-height: 1;
+}
+
+.testimonial blockquote {
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--black);
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+.testimonial cite {
+  font-style: normal;
+  font-size: 0.9rem;
+  color: var(--grey);
+  letter-spacing: 0.1em;
+}
+
+.testimonial cite span {
+  color: var(--red);
+}
+
+@media (max-width: 768px) {
+  .testimonial {
+    padding: 4rem 2rem;
+  }
+
+  .quote-mark {
+    font-size: 8rem;
+    top: -2rem;
+    left: 0;
+  }
+}

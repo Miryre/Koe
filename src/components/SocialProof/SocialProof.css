@@ -1,0 +1,23 @@
+.social-proof {
+  padding: 3rem 4rem;
+  background: var(--tan);
+  text-align: center;
+}
+
+.social-proof p {
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+.social-proof span {
+  color: var(--red);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .social-proof {
+    padding: 2rem;
+  }
+}

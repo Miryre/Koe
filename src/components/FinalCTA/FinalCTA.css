@@ -1,0 +1,51 @@
+.final-cta {
+  padding: 10rem 4rem;
+  background: var(--black);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta__kanji {
+  position: absolute;
+  font-family: var(--font-heading);
+  font-size: 40rem;
+  color: var(--white);
+  opacity: 0.02;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.final-cta h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--white);
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.final-cta p {
+  color: var(--tan);
+  font-size: 1.1rem;
+  max-width: 500px;
+  margin: 0 auto 2.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.final-cta .btn {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .final-cta {
+    padding: 6rem 2rem;
+  }
+
+  .final-cta__kanji {
+    font-size: 20rem;
+  }
+}
